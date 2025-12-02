@@ -4,6 +4,7 @@ Trading and economy system
 import random
 from typing import Dict
 from src.world.island_generator import Island
+from src.core.config import GameConfig
 
 class Port:
     """Port for trading"""
